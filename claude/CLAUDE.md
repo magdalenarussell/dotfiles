@@ -27,6 +27,9 @@ here, treat that as an oversight worth flagging, not as emphasis.
 
 All substantive code work follows four steps, in order:
 
+0. **Worth it?** — if the request changes an existing working component rather than
+   adding something new, run the `change.worth-it` skill before step 1 and act on its
+   verdict. New functionality skips straight to step 1.
 1. **Issue** — open a GitHub issue describing the problem or feature.
 2. **Branch** — cut a new branch off the default branch to implement that issue.
 3. **Draft PR** — open it as a draft, referencing the issue.
@@ -49,6 +52,10 @@ Two skills bracket the work: `task.start` for steps 1–2, `task.finish` for ste
 - **Don't skip ahead.** No branch without an issue, no PR without a branch.
   If something is already out of order, point it out instead of silently
   patching over it.
+- **Rework gets gated.** A rewrite, redesign, swap of approach, or "while we're here"
+  improvement to something that already works goes through step 0 first — including
+  when the idea is mine and sounds obviously right. A DEFER or DROP verdict means
+  offering to draft an issue, not implementing anyway.
 
 ## GitHub issues and PR descriptions
 
@@ -73,6 +80,9 @@ Write for a person seeing the work for the first time. Concise, plain English.
 - A PR that closes an issue opens with "This PR resolves #<n>".
 - Order: what it addresses (often restatable from the issue) → summary of
   changes → experimental results, if any.
+- **Don't hard-wrap.** Write each paragraph and bullet as one long line so it fills
+  the full width of GitHub's text column. Hard-wrapped prose renders with ragged
+  short lines there.
 - Write the body to a file and pass it to `gh` with `--body-file`, never inline.
 
 ## Git commits
