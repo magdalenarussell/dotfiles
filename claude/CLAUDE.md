@@ -191,6 +191,22 @@ If a project does acquire outside users, its own `CLAUDE.md` overrides this.
 - Unit tests for components in isolation, integration tests for interactions,
   hypothesis for property-based testing where it fits.
 
+## Analyses
+
+Answer a question with the simplest view that could settle it: the raw data
+plotted, or a readout the project already reports, restricted to the cells,
+samples, or subset that bear on the question.
+
+- **Show that view first.** Build a new statistic, score, or summary metric only
+  after the simple view is on screen and leaves something genuinely open.
+- **Say what's still open.** When moving past the simple view, state what it
+  showed and what it couldn't resolve — that's the justification for the next step.
+- **One step at a time.** Don't stack transforms, normalizations, or derived
+  quantities in a single pass. Each added layer is a place the result can go
+  wrong silently.
+- **Reuse before inventing.** If the project already computes something close,
+  use it rather than writing a parallel calculation.
+
 ## Figures
 
 Load the `figures` skill before writing or editing any plotting code — always, not
