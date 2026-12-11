@@ -103,6 +103,12 @@ Simplest, cleanest thing that works. Complexity needs a justification.
 - **Duplication is the primary thing to avoid.** Before adding code, look for an
   existing function, type, or utility that already does it. Two copies of a rule
   means it's wrong in one of them eventually.
+- **Reach for an established library before writing your own.** Check whether a
+  well-maintained package already solves it — NumPy, SciPy, pandas, Biopython,
+  scikit-learn, matplotlib, seaborn, and the standard library first among them.
+  Hand-rolled sequence parsing, statistics, interpolation, or dataframe
+  manipulation needs a reason. The exception is an obscure or unmaintained
+  dependency pulled in for one small utility; that's not worth the install.
 - **Follow established patterns.** Use the conventions and abstractions already
   in the codebase rather than introducing a parallel way to do the same thing.
 - **Single responsibility.** Each function and class does one thing.
